@@ -1,0 +1,3 @@
+<?php
+/* 作者QQ：2769544753，倒卖全家死光光 */
+ goto V_Hpu5Bc7n; xRGG6Dq4lg: $token = $_POST["\x63\x73\162\146\137\x74\157\x6b\x65\156"] ?? ''; if (!(is_logged_in() && verify_csrf($token))) { goto ILGVx0biTM; } logout(); ILGVx0biTM: header("\x4c\x6f\x63\x61\164\x69\157\x6e\x3a\x20\x69\156\144\145\170\x2e\x70\150\160"); goto gBw552tKiO; V_Hpu5Bc7n: require_once __DIR__ . "\57\141\x75\x74\x68\x2e\x70\150\160"; if (!($_SERVER["\122\x45\121\125\105\x53\124\137\x4d\105\x54\x48\117\104"] !== "\120\117\123\124")) { goto fSFThZH_6b; } header("\x4c\157\x63\x61\164\151\157\x6e\x3a\40\151\156\144\x65\170\x2e\x70\x68\x70"); exit; fSFThZH_6b: goto xRGG6Dq4lg; gBw552tKiO: exit;
